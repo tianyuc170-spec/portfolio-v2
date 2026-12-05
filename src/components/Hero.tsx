@@ -317,7 +317,7 @@ export function Hero() {
             <p className="text-base font-medium text-fg md:text-xl">
               <span className="block overflow-hidden">
                 <span className="block" data-hero-line>
-                  {SITE.designer} — 商业视觉与品牌设计
+                  {SITE.designer} — 个人视觉设计作品集
                 </span>
               </span>
             </p>

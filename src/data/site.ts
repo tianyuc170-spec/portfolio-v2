@@ -2,15 +2,15 @@ export const SITE = {
   brand: 'TIANYUC DESIGN',
   designer: '陈天宇',
   designerEn: 'Chen Tianyu',
-  tagline: '摄影 · 品牌视觉 · 商业空间与电商全案设计',
+  tagline: '摄影 · 品牌视觉 · 商业空间与电商视觉设计',
   wechat: 'z2728588294',
-  location: '中国 · 商业视觉与品牌设计工作室',
-  status: '档期开放',
-  services: '承接品牌全案 / 电商视觉 / 商业平面与空间落地',
+  location: '中国 · 视觉设计师',
+  status: '2026 作品集归档',
+  services: '品牌识别 VI / 商业海报 / 空间文化墙 / 电商视觉 / 室内空间表现',
   bio: [
-    '深耕商业视觉与品牌系统构建，擅长将品牌策略、三维空间光影与印前实体工艺统一于克制而有力的视觉秩序之中。',
-    '从品牌识别 VI、节点商业海报、大型展陈文化墙到电商视觉与空间效果图，兼顾高审美表达与 1:1 施工、印刷及多端交付精度。',
+    '本作品集收录陈天宇在品牌识别 VI、商业海报、空间文化墙展陈、电商产品视觉及三维室内空间渲染等方向的代表性设计实践。',
+    '注重从视觉概念到实际落地的完整表达，涵盖三维光影渲染、版式秩序构建、印前工艺规范及多端视觉呈现。',
   ],
   bioEn:
-    'Independent commercial visual & brand studio crafting identities, editorial print, spatial exhibitions, and e-commerce visuals with production-grade precision.',
+    'Selected visual design portfolio of Chen Tianyu — spanning brand identity, commercial posters, spatial exhibitions, e-commerce visuals, and 3D interior rendering.',
 } as const

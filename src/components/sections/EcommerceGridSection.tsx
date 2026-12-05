@@ -7,7 +7,13 @@ import { SectionHeader } from '../ui/SectionHeader.tsx'
 
 const ECOM_ROWS: string[][] = [
   ['ecom-provocativo-abyss-stand', 'ecom-ipad-keyboard', 'ecom-harman-speaker'],
-  ['ecom-ing-earbuds', 'ecom-robot-vacuum'],
+  ['ecom-ing-earbuds', 'ecom-cordless-drill', 'ecom-rattan-lounge-chair'],
+  [
+    'ecom-aesop-body-balm',
+    'ecom-bosch-coffee-maker',
+    'ecom-niolife-tumbler',
+    'ecom-robot-vacuum',
+  ],
 ]
 
 export function EcommerceGridSection() {

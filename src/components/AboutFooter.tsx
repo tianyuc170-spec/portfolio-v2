@@ -79,12 +79,12 @@ export function AboutFooter() {
       <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
         <div className="md:col-span-5" data-about-reveal>
           <p className="font-mono text-[11px] tracking-[0.18em] text-accent uppercase">
-            06 / STUDIO &amp; CONTACT
+            06 / PORTFOLIO &amp; CONTACT
           </p>
           <h2 className="mt-4 font-display text-[clamp(3.25rem,8vw,7rem)] leading-[0.88] font-semibold tracking-[-0.04em] text-fg uppercase">
             ABOUT
             <span className="mt-2 block text-[clamp(1.5rem,3vw,2.75rem)] font-medium tracking-normal text-fg/85">
-              关于工作室
+              关于作品集
             </span>
           </h2>
         </div>
@@ -186,7 +186,7 @@ export function AboutFooter() {
 
         <div className="space-y-2 md:col-span-6 md:text-right">
           <p className="font-mono text-[11px] tracking-[0.18em] text-muted uppercase">
-            AVAILABILITY / 合作范畴
+            ARCHIVE / 作品集收录范围
           </p>
           <p className="font-mono text-base text-fg/85 md:text-lg">
             {SITE.status} · {SITE.location}
