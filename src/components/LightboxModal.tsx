@@ -238,12 +238,26 @@ function LightboxDialog({ state }: { state: LightboxState }) {
           className="absolute inset-x-0 top-16 bottom-0 overflow-y-auto overscroll-contain px-[4vw] py-8 md:px-[6vw]"
         >
           <div ref={mediaWrapRef} className="mx-auto">
+            {work.isLongScroll && (
+              <div
+                className="mx-auto mb-3 flex flex-wrap items-center justify-between gap-2 border border-line bg-surface px-3.5 py-2 font-mono text-[11px] tracking-[0.14em]"
+                style={{ width: 'min(100%, 1040px)' }}
+              >
+                <span className="text-accent uppercase">
+                  ↕ LONG CASE STUDY · 向下滚动浏览完整高清长图
+                </span>
+                <span className="text-muted">
+                  {work.width} × {work.height} PX
+                </span>
+              </div>
+            )}
+
             <div
               className="relative mx-auto overflow-hidden bg-surface"
               style={
                 work.isLongScroll
                   ? {
-                      width: 'min(100%, 860px)',
+                      width: 'min(100%, 1040px)',
                       aspectRatio: work.aspectRatio,
                     }
                   : {

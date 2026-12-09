@@ -108,7 +108,7 @@ export const categories: Category[] = [
     titleZh: '电商视觉 & 详情页',
     titleEn: 'E-COMMERCE & PRODUCT',
     navLabel: '电商',
-    count: 10,
+    count: 11,
     formats: ['PSD', 'PNG', 'WEBP', 'JPG'],
     summary:
       '打造全平台高点击主图、产品光影精修与沉浸式详情页，用清晰卖点逻辑提升转化表现。',
@@ -117,7 +117,7 @@ export const categories: Category[] = [
       '800×800 / 3:4 高点击率主图、直通车图与纯白底精修图',
       '产品 3D 质感重塑、光影精修与高品质生活方式场景合成',
       '790px / 750px 零缝隙切片长图详情页与可改字分层 PSD',
-      '天猫 / 淘宝 / 京东 / 抖音商城 / 小红书多端视觉规范适配',
+      '亚马逊 Listing / Premium A+ 与天猫 / 京东 / 抖音 / 小红书多端视觉规范适配',
     ],
   },
   {
@@ -385,7 +385,25 @@ export const works: Work[] = [
     featured: false,
   }),
 
-  // 04 · 电商视觉 & 详情页 (10 张)
+  // 04 · 电商视觉 & 详情页 (11 张)
+  defineWork({
+    id: 'ecom-amazon-aura-dome-case',
+    categoryId: 'ecommerce',
+    title: 'Aura Dome 360° 氛围音响 · 亚马逊 Listing 与高级 A+ 全套视觉全案',
+    subtitle:
+      'Amazon Full-Funnel Visual System · 7-Image Gallery + Mobile & Desktop Premium A+',
+    client: 'Aura Dome / 跨境声学消费电子',
+    year: 2026,
+    spec: '1464×7402 全案超长图 / 7 张 2000×2000 Listing 套图 + 7 模块桌面端高级 A+ (1464×600) + 7 模块移动端 A+ (600×450)',
+    width: 1464,
+    height: 7402,
+    aspectRatio: 0.1978,
+    tags: ['亚马逊 Listing', '高级 A+ 页面', '长图详情页', '3C 声学电商'],
+    palette: ['#17191D', '#E0A957', '#F5F3EE', '#313640'],
+    description:
+      '面向欧美跨境市场的 360° 氛围蓝牙音箱亚马逊全套视觉全案。完整涵盖品牌色彩规范、7 张 2000×2000 高转化 Listing 主副图（纯白底主图、声学结构剖面、场景氛围与触控交互）、7 组 600×450 移动端高级 A+ 模块，以及 7 屏 1464×600 桌面端沉浸式高级 A+ 叙事页面，以暗调声学光影与暖木极简家居的明暗节奏兼顾品牌溢价与转化表现。',
+    featured: true,
+  }),
   defineWork({
     id: 'ecom-provocativo-abyss-stand',
     categoryId: 'ecommerce',
