@@ -108,7 +108,7 @@ export const categories: Category[] = [
     titleZh: '电商视觉 & 详情页',
     titleEn: 'E-COMMERCE & PRODUCT',
     navLabel: '电商',
-    count: 11,
+    count: 12,
     formats: ['PSD', 'PNG', 'WEBP', 'JPG'],
     summary:
       '打造全平台高点击主图、产品光影精修与沉浸式详情页，用清晰卖点逻辑提升转化表现。',
@@ -117,7 +117,7 @@ export const categories: Category[] = [
       '800×800 / 3:4 高点击率主图、直通车图与纯白底精修图',
       '产品 3D 质感重塑、光影精修与高品质生活方式场景合成',
       '790px / 750px 零缝隙切片长图详情页与可改字分层 PSD',
-      '亚马逊 Listing / Premium A+ 与天猫 / 京东 / 抖音 / 小红书多端视觉规范适配',
+      '亚马逊 Listing / Premium A+ 与拼多多 / 天猫 / 京东 / 抖音 / 小红书多端视觉规范适配',
     ],
   },
   {
@@ -385,7 +385,7 @@ export const works: Work[] = [
     featured: false,
   }),
 
-  // 04 · 电商视觉 & 详情页 (11 张)
+  // 04 · 电商视觉 & 详情页 (12 张)
   defineWork({
     id: 'ecom-amazon-aura-dome-case',
     categoryId: 'ecommerce',
@@ -402,6 +402,24 @@ export const works: Work[] = [
     palette: ['#17191D', '#E0A957', '#F5F3EE', '#313640'],
     description:
       '面向欧美跨境市场的 360° 氛围蓝牙音箱亚马逊全套视觉全案。完整涵盖品牌色彩规范、7 张 2000×2000 高转化 Listing 主副图（纯白底主图、声学结构剖面、场景氛围与触控交互）、7 组 600×450 移动端高级 A+ 模块，以及 7 屏 1464×600 桌面端沉浸式高级 A+ 叙事页面，以暗调声学光影与暖木极简家居的明暗节奏兼顾品牌溢价与转化表现。',
+    featured: true,
+  }),
+  defineWork({
+    id: 'ecom-pdd-ripple-speaker-case',
+    categoryId: 'ecommerce',
+    title: '声光水波纹蓝牙音箱 · 拼多多全套 11 张高转化主图与详情页',
+    subtitle:
+      'PDD Domestic E-Commerce Suite · 6 Conversion Hero Images + 5-Screen Detail Page',
+    client: '3C 声学数码 / 国内平台电商全案',
+    year: 2026,
+    spec: '800×10135 全套 11 张超长图 / 6 张 800×800 高转化主图（营销首图置顶）+ 5 屏沉浸式详情页',
+    width: 800,
+    height: 10135,
+    aspectRatio: 0.0789,
+    tags: ['拼多多全套', '高点击主图', '长图详情页', '3C 声学电商'],
+    palette: ['#181819', '#6C5D50', '#EBE8E1', '#BDB0A0'],
+    description:
+      '面向国内拼多多与主流综合电商平台打造的 360° 声光水波纹蓝牙音箱全套转化视觉方案。采用「主图 6 营销促转首图置顶」策略，集齐 6 张 800×800 主图套图（活动价锚点首图、声场旗舰、下沉低音、蓝牙 5.3 双模、背光触控工艺及纯白底合规图）与 5 屏沉浸式详情页（全向声场架构、精工材质拆解、暖白水波纹客厅光影、双模一触即控实景及完整产品规格包装清单），兼顾点击率与客单价说服力。',
     featured: true,
   }),
   defineWork({

@@ -185,6 +185,8 @@ function LightboxDialog({ state }: { state: LightboxState }) {
 
   if (!work) return null
 
+  const longScrollMaxWidth = Math.min(work.width, 1040)
+
   return (
     <div
       ref={dialogRef}
@@ -241,7 +243,7 @@ function LightboxDialog({ state }: { state: LightboxState }) {
             {work.isLongScroll && (
               <div
                 className="mx-auto mb-3 flex flex-wrap items-center justify-between gap-2 border border-line bg-surface px-3.5 py-2 font-mono text-[11px] tracking-[0.14em]"
-                style={{ width: 'min(100%, 1040px)' }}
+                style={{ width: `min(100%, ${longScrollMaxWidth}px)` }}
               >
                 <span className="text-accent uppercase">
                   ↕ LONG CASE STUDY · 向下滚动浏览完整高清长图
@@ -257,7 +259,7 @@ function LightboxDialog({ state }: { state: LightboxState }) {
               style={
                 work.isLongScroll
                   ? {
-                      width: 'min(100%, 1040px)',
+                      width: `min(100%, ${longScrollMaxWidth}px)`,
                       aspectRatio: work.aspectRatio,
                     }
                   : {
