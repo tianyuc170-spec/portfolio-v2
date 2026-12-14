@@ -101,7 +101,7 @@ export function SpatialStackSection() {
 
                 <span className="mt-4 flex flex-wrap items-baseline justify-between gap-3 border-t border-line pt-3">
                   <span className="font-mono text-[11px] tracking-[0.18em] text-accent">
-                    03.{String(index + 1).padStart(2, '0')} /{' '}
+                    {category.code}.{String(index + 1).padStart(2, '0')} /{' '}
                     {String(items.length).padStart(2, '0')}
                   </span>
                   <span className="text-sm font-medium text-fg md:text-base">

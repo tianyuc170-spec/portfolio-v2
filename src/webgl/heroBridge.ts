@@ -22,12 +22,12 @@ export interface HeroBridgeSnapshot {
 
 const FEATURED_HERO_IDS: string[] = [
   'brand-corporate-vi-system',
-  'muse-skin-lab',
+  'solene-paris-serum-kv',
   'culture-party-building-3d',
   'ecom-provocativo-abyss-stand',
   'interior-minimalist-living-3d',
-  'luna-nail-galaxy',
-  'tianyuc-brand-mockup',
+  'maison-eclat-jewelry-kv',
+  'ecom-vetiver-water',
 ]
 
 function buildHeroItems(): HeroGalleryItem[] {

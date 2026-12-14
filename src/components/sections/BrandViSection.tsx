@@ -123,9 +123,6 @@ export function BrandViSection() {
                 <span className="mt-1.5 block truncate text-sm font-medium text-fg md:text-base">
                   {work.title}
                 </span>
-                <span className="mt-0.5 block truncate font-mono text-[11px] text-muted">
-                  {work.subtitle}
-                </span>
               </span>
             </button>
           ))}

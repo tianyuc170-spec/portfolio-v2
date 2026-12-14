@@ -6,7 +6,6 @@ import { Hero } from './components/Hero.tsx'
 import { LightboxModal } from './components/LightboxModal.tsx'
 import { BrandViSection } from './components/sections/BrandViSection.tsx'
 import { EcommerceGridSection } from './components/sections/EcommerceGridSection.tsx'
-import { PosterGridSection } from './components/sections/PosterGridSection.tsx'
 import { SpatialStackSection } from './components/sections/SpatialStackSection.tsx'
 import { SpotlightSection } from './components/sections/SpotlightSection.tsx'
 import { LightboxProvider } from './context/LightboxContext.tsx'
@@ -31,7 +30,6 @@ export default function App() {
           <Hero />
           <DisciplineMarquee />
           <BrandViSection />
-          <PosterGridSection />
           <SpatialStackSection />
           <EcommerceGridSection />
           <SpotlightSection categoryId="interior" />

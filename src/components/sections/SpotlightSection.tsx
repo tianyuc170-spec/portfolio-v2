@@ -99,7 +99,7 @@ export function SpotlightSection({ categoryId }: SpotlightSectionProps) {
     >
       <SectionHeader category={category} />
 
-      <div className="px-[4vw] pb-[16vh]">
+      <div className="px-[4vw] pb-[14vh]">
         {/* Full-Width Cinema Hero Visual Frame */}
         <button
           type="button"
@@ -112,121 +112,49 @@ export function SpotlightSection({ categoryId }: SpotlightSectionProps) {
           </span>
         </button>
 
-        {/* Horizontal 12-Column Editorial Specification Sheet */}
-        <aside className="spot-card mt-8 border border-line bg-surface/75 p-6 md:p-8">
-          {/* Top Bar */}
+        {/* Compact Horizontal Caption Strip */}
+        <aside className="spot-card mt-5 border border-line bg-surface/75 px-5 py-4">
           <div
             data-spot-row
-            className="flex flex-wrap items-center justify-between gap-4 border-b border-line pb-5"
+            className="flex flex-wrap items-center justify-between gap-4"
           >
-            <div>
-              <p className="font-mono text-[11px] tracking-[0.16em] text-accent uppercase">
-                {category.code} / {category.titleEn}
-              </p>
-              <h3 className="mt-1.5 text-lg font-medium text-fg md:text-2xl">
+            <div className="min-w-0 flex-1 space-y-1">
+              <div className="flex flex-wrap items-center gap-3 font-mono text-[11px] tracking-[0.14em]">
+                <span className="text-accent uppercase">
+                  {category.code}.01 · {work.client}
+                </span>
+                <span className="text-muted">{work.spec}</span>
+              </div>
+              <h3 className="text-base font-medium text-fg md:text-lg">
                 {work.title}
               </h3>
-              <p className="mt-1 font-mono text-xs text-muted">
-                {work.subtitle}
-              </p>
-            </div>
-
-            <button
-              type="button"
-              data-cursor="link"
-              onClick={() => open(categoryId, 0)}
-              className="inline-flex shrink-0 items-center gap-3 border border-line px-4 py-2.5 font-mono text-xs tracking-[0.16em] text-fg uppercase transition-colors hover:border-accent hover:bg-accent hover:text-white"
-            >
-              <span>查看大图 VIEW FULL</span>
-              <span>↗</span>
-            </button>
-          </div>
-
-          {/* 3-Column Body */}
-          <div className="mt-6 grid grid-cols-1 gap-8 lg:grid-cols-12">
-            {/* Col 1: Project Overview & Palette */}
-            <div data-spot-row className="lg:col-span-4">
-              <p className="font-mono text-[10px] tracking-[0.14em] text-muted uppercase">
-                OVERVIEW / 项目说明
-              </p>
-              <p className="mt-2 text-sm leading-relaxed text-fg/85">
+              <p className="text-xs text-muted md:text-sm">
                 {work.description}
               </p>
+            </div>
 
-              <div className="mt-5 flex flex-wrap gap-x-4 gap-y-2">
+            <div className="flex shrink-0 flex-wrap items-center gap-4">
+              <div className="hidden items-center gap-2 sm:flex">
                 {work.palette.map((hex) => (
-                  <div key={hex} className="flex items-center gap-2">
-                    <span
-                      className="h-3.5 w-3.5 shrink-0 rounded-full border border-line"
-                      style={{ backgroundColor: hex }}
-                      aria-hidden="true"
-                    />
-                    <span className="font-mono text-[10px] text-muted uppercase">
-                      {hex}
-                    </span>
-                  </div>
+                  <span
+                    key={hex}
+                    className="h-3.5 w-3.5 rounded-full border border-line"
+                    style={{ backgroundColor: hex }}
+                    title={hex}
+                    aria-hidden="true"
+                  />
                 ))}
               </div>
-            </div>
 
-            {/* Col 2: Key Specs */}
-            <div
-              data-spot-row
-              className="lg:col-span-3 lg:border-l lg:border-line lg:pl-8"
-            >
-              <dl className="space-y-3.5 text-xs">
-                <div>
-                  <dt className="font-mono text-[10px] tracking-[0.14em] text-muted uppercase">
-                    SPEC / 规格
-                  </dt>
-                  <dd className="mt-1 text-fg/90">{work.spec}</dd>
-                </div>
-                <div className="flex justify-between gap-4">
-                  <div>
-                    <dt className="font-mono text-[10px] tracking-[0.14em] text-muted uppercase">
-                      CLIENT / 客户
-                    </dt>
-                    <dd className="mt-1 text-fg/90">{work.client}</dd>
-                  </div>
-                  <div className="text-right">
-                    <dt className="font-mono text-[10px] tracking-[0.14em] text-muted uppercase">
-                      YEAR / 年份
-                    </dt>
-                    <dd className="mt-1 font-mono text-fg/90">{work.year}</dd>
-                  </div>
-                </div>
-                <div>
-                  <dt className="font-mono text-[10px] tracking-[0.14em] text-muted uppercase">
-                    DELIVERABLES / 交付格式
-                  </dt>
-                  <dd className="mt-1 font-mono text-[11px] text-fg/80">
-                    {category.formats.join(' · ')}
-                  </dd>
-                </div>
-              </dl>
-            </div>
-
-            {/* Col 3: Craft Standards (2x2 Grid) */}
-            <div
-              data-spot-row
-              className="lg:col-span-5 lg:border-l lg:border-line lg:pl-8"
-            >
-              <p className="font-mono text-[10px] tracking-[0.14em] text-muted uppercase">
-                STANDARDS / 工艺与交付标准
-              </p>
-              <ol className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
-                {category.standards.map((std, i) => (
-                  <li
-                    key={std}
-                    className="flex gap-2.5 text-xs leading-relaxed text-muted"
-                  >
-                    <span className="font-mono text-[10px] text-accent">
-                      0{i + 1}
-                    </span>
-                    <span>{std}</span>
-                  </li>
-                ))}
-              </ol>
+              <button
+                type="button"
+                data-cursor="link"
+                onClick={() => open(categoryId, 0)}
+                className="inline-flex shrink-0 items-center gap-2 border border-line px-4 py-2 font-mono text-xs tracking-[0.14em] text-fg uppercase transition-colors hover:border-accent hover:bg-accent hover:text-white"
+              >
+                <span>查看大图</span>
+                <span>↗</span>
+              </button>
             </div>
           </div>
         </aside>

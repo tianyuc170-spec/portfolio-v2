@@ -16,7 +16,6 @@ export function Hero() {
   const sectionRef = useRef<HTMLElement>(null)
   const h1Ref = useRef<HTMLHeadingElement>(null)
   const countRef = useRef<HTMLSpanElement>(null)
-  const enSubRef = useRef<HTMLParagraphElement>(null)
   const copyTimerRef = useRef<number | undefined>(undefined)
   const [copied, setCopied] = useState(false)
   const dragStateRef = useRef({
@@ -65,8 +64,7 @@ export function Hero() {
       const root = sectionRef.current
       const h1 = h1Ref.current
       const countEl = countRef.current
-      const enSub = enSubRef.current
-      if (!root || !h1 || !countEl || !enSub) return
+      if (!root || !h1 || !countEl) return
 
       const mm = gsap.matchMedia()
       mm.add(
@@ -89,10 +87,6 @@ export function Hero() {
           const zhLines = root.querySelectorAll('[data-hero-line]')
           const cueEls = root.querySelectorAll('[data-hero-cue]')
           const wordSplit = SplitText.create('.hero-word', { type: 'chars' })
-          const subSplit = SplitText.create(enSub, {
-            type: 'lines',
-            mask: 'lines',
-          })
 
           const counter = { value: 0 }
           const tl = gsap.timeline()
@@ -139,16 +133,6 @@ export function Hero() {
               0.42,
             )
             .from(
-              subSplit.lines,
-              {
-                yPercent: 115,
-                stagger: MOTION_CONFIG.stagger.lines,
-                duration: MOTION_CONFIG.duration.heroLines,
-                ease: MOTION_CONFIG.ease.reveal,
-              },
-              0.52,
-            )
-            .from(
               cueEls,
               {
                 y: 16,
@@ -156,7 +140,7 @@ export function Hero() {
                 duration: MOTION_CONFIG.duration.fade,
                 ease: MOTION_CONFIG.ease.soft,
               },
-              0.72,
+              0.62,
             )
 
           if (isDesktop) {
@@ -311,9 +295,9 @@ export function Hero() {
           </div>
         </div>
 
-        {/* Restrained Chinese Positioning + English Editorial Subline */}
-        <div className="mt-8 grid grid-cols-1 gap-6 border-t border-line/70 pt-5 md:grid-cols-12">
-          <div className="space-y-1.5 md:col-span-7">
+        {/* Restrained Chinese Positioning */}
+        <div className="mt-7 border-t border-line/70 pt-4">
+          <div className="space-y-1">
             <p className="text-base font-medium text-fg md:text-xl">
               <span className="block overflow-hidden">
                 <span className="block" data-hero-line>
@@ -321,29 +305,12 @@ export function Hero() {
                 </span>
               </span>
             </p>
-            <p className="text-sm text-fg/85 md:text-base">
+            <p className="text-xs text-muted md:text-sm">
               <span className="block overflow-hidden">
                 <span className="block" data-hero-line>
                   {SITE.tagline}
                 </span>
               </span>
-            </p>
-            <p className="text-xs text-muted md:text-sm">
-              <span className="block overflow-hidden">
-                <span className="block" data-hero-line>
-                  {SITE.services}
-                </span>
-              </span>
-            </p>
-          </div>
-
-          <div className="md:col-span-5 md:flex md:items-end md:justify-end">
-            <p
-              ref={enSubRef}
-              className="max-w-sm font-mono text-xs leading-relaxed tracking-[0.06em] text-muted md:text-right"
-            >
-              Visual identity, key visuals, spaces &amp; e-commerce — crafted with
-              editorial precision.
             </p>
           </div>
         </div>
@@ -416,7 +383,7 @@ export function Hero() {
         )}
 
         <div className="pointer-events-none hidden items-center gap-4 font-mono text-[11px] tracking-[0.16em] text-muted sm:flex">
-          <span>01 — 05</span>
+          <span>01 — 04</span>
           <span className="text-fg/60">{SITE.location}</span>
         </div>
       </div>

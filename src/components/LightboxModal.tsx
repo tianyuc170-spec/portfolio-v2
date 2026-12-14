@@ -246,7 +246,7 @@ function LightboxDialog({ state }: { state: LightboxState }) {
                 style={{ width: `min(100%, ${longScrollMaxWidth}px)` }}
               >
                 <span className="text-accent uppercase">
-                  ↕ LONG CASE STUDY · 向下滚动浏览完整高清长图
+                  ↕ 向下滚动浏览完整高清长图
                 </span>
                 <span className="text-muted">
                   {work.width} × {work.height} PX
@@ -289,11 +289,7 @@ function LightboxDialog({ state }: { state: LightboxState }) {
                 </span>
               </div>
 
-              <p className="mt-1 font-mono text-xs text-muted">
-                {work.subtitle}
-              </p>
-
-              <p className="mt-4 border-l-2 border-accent pl-3 font-mono text-xs text-fg/85">
+              <p className="mt-3 border-l-2 border-accent pl-3 font-mono text-xs text-fg/85">
                 {work.spec}
               </p>
 

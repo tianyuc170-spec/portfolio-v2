@@ -81,17 +81,20 @@ export function SectionHeader({ category }: SectionHeaderProps) {
   )
 
   return (
-    <div ref={containerRef} className="px-[4vw] pt-[16vh] pb-[7vh]">
+    <div ref={containerRef} className="px-[4vw] pt-[11vh] pb-[5vh]">
       <div className="flex items-center justify-between border-t border-line pt-4 font-mono text-[11px] tracking-[0.18em] text-muted uppercase">
         <span>
           {category.code} — {category.titleEn}
         </span>
-        <span>{String(category.count).padStart(2, '0')} WORKS</span>
+        <span className="flex items-center gap-4">
+          <span className="hidden sm:inline">{category.formats.join(' · ')}</span>
+          <span>{String(category.count).padStart(2, '0')} WORKS</span>
+        </span>
       </div>
 
-      <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-12 md:items-end">
+      <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-12 md:items-end">
         <div className="md:col-span-4" data-fade>
-          <p className="font-display text-[clamp(4.5rem,13vw,11.5rem)] leading-[0.8] font-semibold tracking-[-0.05em] text-fg">
+          <p className="font-display text-[clamp(4.25rem,11.5vw,10rem)] leading-[0.8] font-semibold tracking-[-0.05em] text-fg">
             {category.code}
             <span className="text-accent">.</span>
           </p>
@@ -100,12 +103,12 @@ export function SectionHeader({ category }: SectionHeaderProps) {
         <div className="md:col-span-8">
           <h2
             ref={enTitleRef}
-            className="font-display text-[clamp(2rem,4.4vw,4.25rem)] leading-[0.95] font-semibold tracking-[-0.03em] text-fg uppercase"
+            className="font-display text-[clamp(1.85rem,4vw,3.85rem)] leading-[0.95] font-semibold tracking-[-0.03em] text-fg uppercase"
           >
             {category.titleEn}
           </h2>
 
-          <p className="mt-4 text-[clamp(1.25rem,2.2vw,2rem)] font-medium tracking-[-0.01em] text-fg">
+          <p className="mt-3 text-[clamp(1.2rem,2vw,1.85rem)] font-medium tracking-[-0.01em] text-fg">
             <span className="block overflow-hidden">
               <span className="block" data-line>
                 {category.titleZh}
@@ -114,30 +117,11 @@ export function SectionHeader({ category }: SectionHeaderProps) {
           </p>
 
           <p
-            className="mt-4 max-w-xl text-sm leading-relaxed text-muted md:text-base"
+            className="mt-2.5 max-w-xl text-sm text-muted md:text-base"
             data-fade
           >
             {category.summary}
           </p>
-
-          <div
-            className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-line/60 pt-4"
-            data-fade
-          >
-            <div className="flex flex-wrap gap-2">
-              {category.deliverables.map((item) => (
-                <span
-                  key={item}
-                  className="border border-line px-2.5 py-1 text-xs text-fg/85"
-                >
-                  {item}
-                </span>
-              ))}
-            </div>
-            <span className="font-mono text-[11px] tracking-[0.14em] text-muted uppercase">
-              {category.formats.join(' · ')}
-            </span>
-          </div>
         </div>
       </div>
     </div>
