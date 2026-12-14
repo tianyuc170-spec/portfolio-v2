@@ -2,11 +2,11 @@ import { Fragment, useEffect, useRef } from 'react'
 import { useSmoothScroll } from '../context/SmoothScrollContext.tsx'
 
 const MARQUEE_ITEMS = [
-  'BRAND IDENTITY 品牌识别',
-  'SKINCARE & BEAUTY 美妆护肤',
-  'SPATIAL DISPLAY 空间展陈',
   'E-COMMERCE 电商视觉',
+  'SKINCARE & BEAUTY 美妆护肤',
   'INTERIOR 室内设计',
+  'BRAND IDENTITY 品牌识别',
+  'SPATIAL DISPLAY 空间展陈',
   '3D VISUALIZATION 商业渲染',
 ] as const
 

@@ -114,7 +114,7 @@ export function BrandViSection() {
               <span className="brand-caption mt-4 block w-0 min-w-full">
                 <span className="flex items-baseline justify-between gap-4 border-t border-line/70 pt-3">
                   <span className="font-mono text-[11px] tracking-[0.16em] text-accent">
-                    01.{String(index + 1).padStart(2, '0')}
+                    {category.code}.{String(index + 1).padStart(2, '0')}
                   </span>
                   <span className="font-mono text-[11px] text-muted">
                     {work.year}

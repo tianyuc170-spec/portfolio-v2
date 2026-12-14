@@ -29,10 +29,10 @@ export default function App() {
         <main className="relative z-10">
           <Hero />
           <DisciplineMarquee />
-          <BrandViSection />
-          <SpatialStackSection />
           <EcommerceGridSection />
           <SpotlightSection categoryId="interior" />
+          <BrandViSection />
+          <SpatialStackSection />
           <AboutFooter />
         </main>
 
